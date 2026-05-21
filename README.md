@@ -2,13 +2,13 @@
 
 **MSc Thesis — Letizia Danovi**  
 TU Delft / Reactor Institute Delft  
-ENDURANCE Project (EU Molten Salt Reactor research)
+ENDURANCE Project
 
 ## Reason
 
 This repository contains the data analysis scripts developed for the
 experimental study of noble metal particle transport and sedimentation
-in a laboratory-scale airlift column, used as a surrogate system for
+in a laboratory airlift column, used as a surrogate system for
 Molten Salt Reactor (MSR) conditions.
 
 This work investigates helium
