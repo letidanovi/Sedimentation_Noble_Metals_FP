@@ -24,7 +24,7 @@ Three research questions are addressed:
 
 | File | Description |
 |------|-------------|
-| `LDA.py` | Parses DXEX v5 `.txt` files; computes mean axial velocity U(z), turbulence intensity TI(r), and cycle time τ across downcomer height levels |
+| `LDA.py` | Processes `.txt` files; computes mean axial velocity U(z), turbulence intensity TI(r), and cycle time τ across downcomer height levels |
 | `bubble_tracking.py` | Processes video frames to detect and track bubbles; outputs equivalent diameter and rise velocity distributions (scale: 0.31 mm/px) |
 | `particle_analysis.ipynb` | Analyses on recovery and sedimentation particles' data |
 
